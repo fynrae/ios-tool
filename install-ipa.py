@@ -1,6 +1,5 @@
 import os
 import sys
-import urllib.parse
 from utils.utils import log, run_usb, push_usb, start_iproxy, stop_iproxy
 
 PORT = 2222                              # iproxy's port
